@@ -1,0 +1,6 @@
+{
+  "name": "KlangSync — ระบบจัดการสต็อกและคลังสินค้า",
+  "description": "เว็บแอปพลิเคชันบริหารจัดการสต็อกสินค้า ตรวจสอบจำนวนสินค้าคงเหลือ บันทึกรับเข้า-เบิกจ่าย สแกน Barcode/QR Code และอัปเดตข้อมูลแบบ Real-time",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
